@@ -9,6 +9,11 @@ function HeroSection() {
         toolsSection?.scrollIntoView({ behavior: 'smooth' })
     }
 
+    const scrollToDemo = () => {
+        const demoSection = document.getElementById('how-it-works')
+        demoSection?.scrollIntoView({ behavior: 'smooth' })
+    }
+
     return (
 
         <section className="relative w-full text-white py-16 px-6 overflow-hidden">
@@ -48,7 +53,7 @@ function HeroSection() {
                         <CircleArrowDown className="relative z-10 w-5 h-5 mt-1 transition-transform" />
                     </button>
 
-                    <button className="group px-8 py-4 bg-transparent border-2 border-cyan-400 text-cyan-400 rounded-2xl font-bold hover:bg-cyan-400/10 hover:border-cyan-300 transition-all duration-300 transform hover:scale-105 relative overflow-hidden">
+                    <button onClick={scrollToDemo} className="group px-8 py-4 bg-transparent border-2 border-cyan-400 text-cyan-400 rounded-2xl font-bold hover:bg-cyan-400/10 hover:border-cyan-300 transition-all duration-300 transform hover:scale-105 relative overflow-hidden">
                         <div className="absolute inset-0 bg-cyan-400/5 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
                         <span className="relative z-10">Watch Demo</span>
                     </button>

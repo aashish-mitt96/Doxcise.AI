@@ -103,7 +103,7 @@ const SlugPage = () => {
     <>
       <SlugHeader />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
           {/* 📝 Input Form */}
@@ -114,7 +114,7 @@ const SlugPage = () => {
                 className="bg-white/5 p-8 rounded-3xl border border-cyan-400/40 backdrop-blur-md shadow-2xl hover:shadow-cyan-500/10 transition-all duration-300 hover:border-cyan-400/60"
               >
                 {/* Header Section */}
-                <div className="mb-8">
+                <div className="mb-8 ">
                   <div className="flex items-center mb-3">
                     <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 flex items-center justify-center mr-3">
                       <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -150,7 +150,7 @@ const SlugPage = () => {
                           onChange={(e) =>
                             handleChange(field.name, e.target.value)
                           }
-                          placeholder={`Enter ${field.label.toLowerCase()}...`}
+                          placeholder={`${field.label}...`}
                         />
                       ) : (
                         <input
@@ -161,7 +161,7 @@ const SlugPage = () => {
                           onChange={(e) =>
                             handleChange(field.name, e.target.value)
                           }
-                          placeholder={`Enter ${field.label.toLowerCase()}...`}
+                          placeholder={`${field.label}...`}
                         />
                       )}
                     </div>

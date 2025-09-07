@@ -1,13 +1,36 @@
 export default [
     {
-        name: 'Blog Title',
+        name: 'Document Summarizer',
+        desc: 'Summarizes long documents into concise bullet points or paragraphs.',
+        category: 'Document',
+        icon: 'https://cdn-icons-png.flaticon.com/128/1828/1828817.png',
+        aiPrompt: 'Summarize the following document content into bullet points.',
+        slug: 'document-summarizer',
+        form: [
+            { label: 'Paste document content', field: 'textarea', name: 'docContent', required: 'true' }
+        ]
+    },
+    {
+        name: 'Code Snippet Generator',
+        desc: 'Generates code snippets in various languages for common tasks.',
+        category: 'Code',
+        icon: 'https://cdn-icons-png.flaticon.com/128/138/138281.png',
+        aiPrompt: 'Generate a code snippet to perform the following task in the specified language.',
+        slug: 'code-snippet-generator',
+        form: [
+            { label: 'Describe the task (e.g., sort array)', field: 'textarea', name: 'task', required: 'true' },
+            { label: 'Programming language', field: 'input', name: 'language' }
+        ]
+    },
+    {
+        name: 'Blog Title Generator',
         desc: 'An AI tool that generates blog titles based on your blog information.',
         category: 'Blog',
         icon: 'https://cdn-icons-png.flaticon.com/128/9079/9079294.png',
         aiPrompt: 'Give me 5 blog topic idea in bullet wise only based on niche and outline and give me result in rich text editor format.',
         slug: 'generate-blog-title',
         form: [
-            { label: 'Enter your blog niche', field: 'input', name: 'niche', required: 'true' },
+            { label: 'Enter your blog topic', field: 'input', name: 'niche', required: 'true' },
             { label: 'Enter blog outline', field: 'textarea', name: 'outline' }
         ]
     },
@@ -20,7 +43,7 @@ export default [
         slug: 'seo-meta-description',
         form: [
             { label: 'Enter content or summary', field: 'textarea', name: 'content', required: 'true' },
-            { label: 'Enter niche or topic', field: 'input', name: 'niche' }
+            { label: 'Enter category or topic', field: 'input', name: 'niche' }
         ]
     },
     {
@@ -85,18 +108,6 @@ export default [
         ]
     },
     {
-        name: 'Cold Email Writer',
-        desc: 'Creates professional cold emails for outreach or sales.',
-        category: 'Email',
-        icon: 'https://cdn-icons-png.flaticon.com/128/1041/1041916.png',
-        aiPrompt: 'Write a cold email introducing my product or service to the given recipient. Keep it concise and formal.',
-        slug: 'cold-email-writer',
-        form: [
-            { label: 'Recipient profession or company', field: 'input', name: 'recipient', required: 'true' },
-            { label: 'What are you offering?', field: 'textarea', name: 'offer' }
-        ]
-    },
-    {
         name: 'Hashtag Generator',
         desc: 'Suggests trending and relevant hashtags for your posts.',
         category: 'Social Media',
@@ -119,17 +130,7 @@ export default [
             { label: 'Enter theme or topic (e.g., success, education)', field: 'input', name: 'theme', required: 'true' }
         ]
     },
-    {
-        name: 'Document Summarizer',
-        desc: 'Summarizes long documents into concise bullet points or paragraphs.',
-        category: 'Document',
-        icon: 'https://cdn-icons-png.flaticon.com/128/1828/1828817.png',
-        aiPrompt: 'Summarize the following document content into bullet points.',
-        slug: 'document-summarizer',
-        form: [
-            { label: 'Paste document content', field: 'textarea', name: 'docContent', required: 'true' }
-        ]
-    },
+
     {
         name: 'Resume Writer',
         desc: 'Generates a tailored resume summary based on your experience and target role.',
@@ -154,18 +155,7 @@ export default [
             { label: 'Job title or role', field: 'input', name: 'jobTitle' }
         ]
     },
-    {
-        name: 'Code Snippet Generator',
-        desc: 'Generates code snippets in various languages for common tasks.',
-        category: 'Code',
-        icon: 'https://cdn-icons-png.flaticon.com/128/138/138281.png',
-        aiPrompt: 'Generate a code snippet to perform the following task in the specified language.',
-        slug: 'code-snippet-generator',
-        form: [
-            { label: 'Describe the task (e.g., sort array)', field: 'textarea', name: 'task', required: 'true' },
-            { label: 'Programming language', field: 'input', name: 'language' }
-        ]
-    },
+
     {
         name: 'Bug Fix Suggestion',
         desc: 'Analyzes buggy code and suggests fixes with explanations.',
